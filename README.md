@@ -1,16 +1,51 @@
-# React + Vite
+# HemaQuiz 🔬
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+HemaQuiz é uma aplicação educacional focada no treinamento prático de identificação morfológica de células sanguíneas. 
 
-Currently, two official plugins are available:
+Utilizando o método de **active recall** (recolhimento ativo), o aplicativo exige que o usuário digite o nome da célula visualizada na lâmina, o que promove uma memorização muito mais eficaz do que questões de múltipla escolha.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Funcionalidades
 
-## React Compiler
+- **Mecânica de Active Recall:** Input de texto livre sem dicas visuais.
+- **Validador Inteligente:** O motor de correção ignora acentuação, maiúsculas/minúsculas, espaços extras, e entende quantidades e plurais (ex: aceita "2 segmentados" e "segmentado e linfócito").
+- **Zoom de Imagem:** Suporte a movimento de pinça (pinch-to-zoom) para análise detalhada da morfologia celular.
+- **PWA (Progressive Web App):** Instalável no celular e computador, funcionando perfeitamente de forma offline.
+- **Área de Administração:** Interface in-app para cadastro de novas lâminas diretamente pelo celular, salvando os dados no dispositivo (`localStorage`).
+- **Design System Premium:** Interface fluida em modo escuro (Dark Mode) com glassmorphism.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tecnologias
 
-## Expanding the ESLint configuration
+- **Frontend:** React + Vite
+- **Estilização:** Vanilla CSS (Variáveis CSS, animações customizadas)
+- **Gestos:** `react-zoom-pan-pinch`
+- **PWA:** `vite-plugin-pwa`
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Como rodar localmente
+
+Certifique-se de ter o Node.js instalado.
+
+1. Clone o repositório:
+```bash
+git clone https://github.com/Suypper/hemaquiz.git
+```
+
+2. Acesse a pasta do projeto:
+```bash
+cd hemaquiz
+```
+
+3. Instale as dependências:
+```bash
+npm install --legacy-peer-deps
+```
+
+4. Inicie o servidor de desenvolvimento:
+```bash
+npm run dev
+```
+
+Acesse `http://localhost:5173` no seu navegador.
+
+## 📱 Deploy na Vercel
+
+O projeto está configurado para deploy contínuo via Vercel. Lembre-se de manter o arquivo `.npmrc` com `legacy-peer-deps=true` para evitar conflitos de versão do Vite com o plugin PWA durante o processo de build da plataforma.
