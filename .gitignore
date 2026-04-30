@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+
+# build
+dist/
+
+# local env
+.env
+.env.local
+
+# misc
+.DS_Store
+*.log
+*.local
+
+# test files
+test_validator.js
+
+# temp/dev files
+superpowers_repo/
+
+# zip original
+Photos-3-001.zip
+
+# generated placeholder images
+public/neutrophil.png
+public/lymphocyte.png
+
+# galeria temp
+public/galeria.html
+
+# PDFs de referência
+*.pdf

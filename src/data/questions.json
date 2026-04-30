@@ -1,0 +1,149 @@
+[
+  {
+    "id": 1,
+    "url_imagem": "/cells/IMG_20260429_142252.jpg",
+    "respostas_aceitas": ["Neutrófilo segmentado", "Segmentado", "Neutrófilo", "Neutrofilo", "Linfócito", "Linfocito"],
+    "categoria": "Série Branca",
+    "descricao": "3 neutrófilos segmentados, 2 linfócitos"
+  },
+  {
+    "id": 2,
+    "url_imagem": "/cells/IMG_20260429_142421.jpg",
+    "respostas_aceitas": ["Linfócito", "Linfocito", "Linfócito típico", "Linfocito tipico"],
+    "categoria": "Série Branca",
+    "descricao": "Linfócito"
+  },
+  {
+    "id": 3,
+    "url_imagem": "/cells/IMG_20260429_142539.jpg",
+    "respostas_aceitas": ["Neutrófilo segmentado", "Segmentado", "Neutrófilo", "Neutrofilo", "Linfócito", "Linfocito"],
+    "categoria": "Série Branca",
+    "descricao": "2 neutrófilos segmentados, 1 linfócito"
+  },
+  {
+    "id": 4,
+    "url_imagem": "/cells/IMG_20260429_142645.jpg",
+    "respostas_aceitas": ["Neutrófilo segmentado", "Segmentado", "Neutrófilo", "Neutrofilo", "Linfócito", "Linfocito"],
+    "categoria": "Série Branca",
+    "descricao": "2 neutrófilos segmentados, 2 linfócitos"
+  },
+  {
+    "id": 5,
+    "url_imagem": "/cells/IMG_20260429_142735.jpg",
+    "respostas_aceitas": ["Eosinófilo", "Eosinofilo", "Eosinófilo segmentado", "Eosinofilo segmentado"],
+    "categoria": "Série Branca",
+    "descricao": "Eosinófilo"
+  },
+  {
+    "id": 6,
+    "url_imagem": "/cells/IMG_20260429_142849.jpg",
+    "respostas_aceitas": ["Neutrófilo segmentado", "Segmentado", "Neutrófilo", "Neutrofilo"],
+    "categoria": "Série Branca",
+    "descricao": "Neutrófilo segmentado"
+  },
+  {
+    "id": 7,
+    "url_imagem": "/cells/IMG_20260429_143139.jpg",
+    "respostas_aceitas": ["Neutrófilo segmentado", "Segmentado", "Neutrófilo", "Neutrofilo"],
+    "categoria": "Série Branca",
+    "descricao": "Neutrófilo segmentado"
+  },
+  {
+    "id": 8,
+    "url_imagem": "/cells/IMG_20260429_143245.jpg",
+    "respostas_aceitas": ["Neutrófilo segmentado", "Segmentado", "Neutrófilo", "Neutrofilo"],
+    "categoria": "Série Branca",
+    "descricao": "2 neutrófilos segmentados"
+  },
+  {
+    "id": 9,
+    "url_imagem": "/cells/IMG_20260429_143506.jpg",
+    "respostas_aceitas": ["Linfócito", "Linfocito", "Linfócito típico", "Linfocito tipico"],
+    "categoria": "Série Branca",
+    "descricao": "Linfócito"
+  },
+  {
+    "id": 10,
+    "url_imagem": "/cells/IMG_20260429_143635.jpg",
+    "respostas_aceitas": ["Neutrófilo segmentado", "Segmentado", "Neutrófilo", "Neutrofilo"],
+    "categoria": "Série Branca",
+    "descricao": "3 neutrófilos segmentados"
+  },
+  {
+    "id": 11,
+    "url_imagem": "/cells/IMG_20260429_143750.jpg",
+    "respostas_aceitas": ["Monócito", "Monocito"],
+    "categoria": "Série Branca",
+    "descricao": "Monócito"
+  },
+  {
+    "id": 12,
+    "url_imagem": "/cells/IMG_20260429_144250.jpg",
+    "respostas_aceitas": ["Linfócito", "Linfocito", "Linfócito típico", "Linfocito tipico"],
+    "categoria": "Série Branca",
+    "descricao": "Linfócito"
+  },
+  {
+    "id": 13,
+    "url_imagem": "/cells/IMG_20260429_144319.jpg",
+    "respostas_aceitas": ["Neutrófilo segmentado", "Segmentado", "Neutrófilo", "Neutrofilo", "Linfócito", "Linfocito"],
+    "categoria": "Série Branca",
+    "descricao": "2 neutrófilos segmentados, 1 linfócito"
+  },
+  {
+    "id": 14,
+    "url_imagem": "/cells/IMG_20260429_144515.jpg",
+    "respostas_aceitas": ["Linfócito", "Linfocito", "Linfócito típico", "Linfocito tipico"],
+    "categoria": "Série Branca",
+    "descricao": "Linfócito"
+  },
+  {
+    "id": 15,
+    "url_imagem": "/cells/IMG_20260429_144609.jpg",
+    "respostas_aceitas": ["Neutrófilo segmentado", "Segmentado", "Neutrófilo", "Neutrofilo"],
+    "categoria": "Série Branca",
+    "descricao": "Neutrófilo segmentado"
+  },
+  {
+    "id": 16,
+    "url_imagem": "/cells/IMG_20260429_144951.jpg",
+    "respostas_aceitas": ["Eosinófilo", "Eosinofilo", "Eosinófilo segmentado", "Eosinofilo segmentado"],
+    "categoria": "Série Branca",
+    "descricao": "Eosinófilo"
+  },
+  {
+    "id": 17,
+    "url_imagem": "/cells/IMG_20260429_145139.jpg",
+    "respostas_aceitas": ["Drepanócito", "Drepanocito", "Célula falciforme", "Celula falciforme", "Codócito", "Codocito", "Célula em alvo", "Celula em alvo"],
+    "categoria": "Série Vermelha",
+    "descricao": "Codócito e drepanócito"
+  },
+  {
+    "id": 18,
+    "url_imagem": "/cells/IMG_20260429_145450.jpg",
+    "respostas_aceitas": ["Linfócito", "Linfocito", "Neutrófilo segmentado", "Segmentado", "Neutrófilo", "Neutrofilo"],
+    "categoria": "Série Branca",
+    "descricao": "2 linfócitos, 1 neutrófilo segmentado"
+  },
+  {
+    "id": 19,
+    "url_imagem": "/cells/IMG_20260429_145503.jpg",
+    "respostas_aceitas": ["Linfócito", "Linfocito", "Linfócito típico", "Linfocito tipico"],
+    "categoria": "Série Branca",
+    "descricao": "2 linfócitos"
+  },
+  {
+    "id": 20,
+    "url_imagem": "/cells/IMG_20260429_145506.jpg",
+    "respostas_aceitas": ["Neutrófilo segmentado", "Segmentado", "Neutrófilo", "Neutrofilo", "Linfócito", "Linfocito"],
+    "categoria": "Série Branca",
+    "descricao": "2 linfócitos, 1 neutrófilo segmentado"
+  },
+  {
+    "id": 21,
+    "url_imagem": "/cells/IMG_20260429_145623.jpg",
+    "respostas_aceitas": ["Monócito", "Monocito", "Linfócito", "Linfocito"],
+    "categoria": "Série Branca",
+    "descricao": "Monócito e linfócito"
+  }
+]
